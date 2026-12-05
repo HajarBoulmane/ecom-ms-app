@@ -73,3 +73,18 @@ From the command line, inside each module folder:
 ./mvnw spring-boot:run
 ```
 
+## 📸 Screenshots
+
+### 1. Service Discovery – Eureka Dashboard
+Displays the registered microservices and their availability through Netflix Eureka.
+
+![Eureka Dashboard](screens/eureka.png)
+
+
+
+### 3. API Gateway – Request Routing
+Demonstrates centralized API access and request routing through Spring Cloud Gateway.
+
+![API Gateway](screens/gateway.png)
+
+
