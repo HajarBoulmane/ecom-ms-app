@@ -85,6 +85,6 @@ Displays the registered microservices and their availability through Netflix Eur
 ### 3. API Gateway – Request Routing
 Demonstrates centralized API access and request routing through Spring Cloud Gateway.
 
-![API Gateway](screens/gateway.png)
+![API Gateway](screens/rest.png)
 
 
